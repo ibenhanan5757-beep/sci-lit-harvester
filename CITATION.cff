@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software in academic work, please cite it using these metadata."
+title: "sci-lit-harvester: Multi-Database Scientific Literature Acquisition, SHA-256 Provenance, Page-Exact PDF Extraction, and Deterministic Stoichiometry Verification"
+type: software
+authors:
+  - family-names: El-Barqie
+    given-names: Benhanan
+    orcid: "https://orcid.org/0009-0006-9744-4223"
+    affiliation: "MAN Insan Cendekia Pekalongan, Indonesia"
+repository-code: "https://github.com/ibenhanan5757-beep/sci-lit-harvester"
+url: "https://ibenhanan5757-beep.github.io/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"
+keywords:
+  - scientific-literature
+  - openalex
+  - crossref
+  - citation-snowballing
+  - retraction-check
+  - provenance-manifest
+  - stoichiometry

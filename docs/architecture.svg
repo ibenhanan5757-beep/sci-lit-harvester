@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="920" height="220">
+  <rect width="920" height="220" fill="#FAF9F6"/>
+  <text x="28" y="34" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#18181B">3-Stage Verifiable Agentic Science Pipeline</text>
+  <text x="28" y="54" font-family="system-ui, sans-serif" font-size="12" fill="#52525B">Schema-linked provenance from open literature acquisition through execution forensics and pixel/vector audit</text>
+
+  <!-- Stage 1 -->
+  <rect x="28" y="76" width="268" height="114" rx="4" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+  <text x="42" y="98" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#1D4ED8">STAGE 1 · ACQUISITION (THIS REPO)</text>
+  <text x="42" y="120" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#18181B">sci-lit-harvester</text>
+  <text x="42" y="142" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• OpenAlex, arXiv, PubMed, Europe PMC</text>
+  <text x="42" y="159" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Crossref + retraction + OA XML/PDF</text>
+  <text x="42" y="176" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Atomic SHA-256 _manifest.json + exact math</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="296" y1="133" x2="322" y2="133" stroke="#52525B" stroke-width="2"/>
+  <polygon points="322,128 332,133 322,138" fill="#52525B"/>
+
+  <!-- Stage 2 -->
+  <rect x="334" y="76" width="268" height="114" rx="4" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="348" y="98" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#52525B">STAGE 2 · PROVENANCE &amp; EVAL</text>
+  <text x="348" y="120" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#18181B">sci-agent-guard</text>
+  <text x="348" y="142" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Consumes _manifest.json ledger 1:1</text>
+  <text x="348" y="159" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• JSONL compliance-theater forensics</text>
+  <text x="348" y="176" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• AB/BA blinding + STOP@k + stylometry</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="602" y1="133" x2="628" y2="133" stroke="#52525B" stroke-width="2"/>
+  <polygon points="628,128 638,133 628,138" fill="#52525B"/>
+
+  <!-- Stage 3 -->
+  <rect x="640" y="76" width="252" height="114" rx="4" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="654" y="98" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#52525B">STAGE 3 · VISUAL PARITY</text>
+  <text x="654" y="120" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#18181B">rea-visual-verify</text>
+  <text x="654" y="142" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• SSIM + EdgeIoU + CIELAB dE2000</text>
+  <text x="654" y="159" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• OKLab/WCAG + OCR claim subset check</text>
+  <text x="654" y="176" font-family="system-ui, sans-serif" font-size="11.5" fill="#3F3F46">• Vector/Figma L0..L4 mutation gate</text>
+</svg>
