@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/ibenhanan5757-beep/sci-lit-harvester/actions/workflows/ci.yml/badge.svg)](https://github.com/ibenhanan5757-beep/sci-lit-harvester/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-green.svg)](https://github.com/ibenhanan5757-beep/sci-lit-harvester/releases/tag/v1.0.0)
 
 Zero-dependency multi-database scientific literature acquisition, citation snowballing, retraction screening, atomic SHA-256 `_manifest.json` provenance, page-exact PDF extraction, and deterministic stoichiometry verification.
 
