@@ -13,13 +13,14 @@ Zero-dependency multi-database scientific literature acquisition, citation snowb
 
 ![Architecture](docs/architecture.svg)
 
-## 3-Stage Verifiable Scientific Pipeline
+## 4-Stage Closed-Loop Scientific Pipeline
 
 | Stage | Repository | Responsibility |
 |---|---|---|
 | Stage 1 · Acquisition | **`sci-lit-harvester`** (this repo) | Multi-DB search, gap radar, snowballing, DOI retraction screen, `_manifest.json` ledger, page-exact PDF & exact chemistry/math checks |
 | Stage 2 · Provenance & Eval | [`sci-agent-guard`](https://github.com/ibenhanan5757-beep/sci-agent-guard) | Consumes `_manifest.json` 1:1, audits JSONL agent execution transcripts for Compliance Theater, `AB/BA` blinding, `STOP@k`, GoSkills FTS5 router |
 | Stage 3 · Visual Parity | [`rea-visual-verify`](https://github.com/ibenhanan5757-beep/rea-visual-verify) | CPU-only SSIM, EdgeIoU, CIELAB $\Delta E_{2000}$, optional INT8 DINOv2, infographic OKLab/OCR parity, Figma/vector mutation gate |
+| Stage 4 · Telemetry & Calibration | [`sci-eval-telemetry`](https://github.com/ibenhanan5757-beep/sci-eval-telemetry) | Stage-gate contracts, cohort-stratified human-vs-LLM calibration, mutation invariants, IDE friction scan, FTS5 memory |
 
 ## 60-Second Quickstart
 
